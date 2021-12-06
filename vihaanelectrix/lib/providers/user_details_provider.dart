@@ -22,11 +22,4 @@ class UserDetailsProvider extends ChangeNotifier {
 
   dynamic get getUser => user;
 
-  // userDetails() async {
-  //   var response = await Server().getMethod(API.userDetails);
-  //   if (response.statusCode == 200) {
-  //     user = jsonDecode(response.body);
-  //     notifyListeners();
-  //   }
-  // }
 }
